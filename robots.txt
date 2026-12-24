@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhibullamahbub.github.io/sam/sitemap.xml
